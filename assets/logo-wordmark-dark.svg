@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="112" viewBox="0 0 420 112" role="img" aria-label="Leafy">
+  <g transform="translate(8 8) scale(1.5)">
+    <circle cx="32" cy="32" r="32" fill="#4A7C59"/>
+    <path d="M32 52V36" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M32 36C32 28 26 22 20 22C20 28 24 34 32 36Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M32 36C32 25 38 16 48 16C48 24 42 32 32 36Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <text x="124" y="70" font-family="Pretendard, 'Apple SD Gothic Neo', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#F0F6F1">Leafy</text>
+  <text x="127" y="98" font-family="Pretendard, 'Apple SD Gothic Neo', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.5" fill="#8FBF9C">반려식물 케어 서비스</text>
+</svg>

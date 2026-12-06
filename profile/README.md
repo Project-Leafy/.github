@@ -1,6 +1,9 @@
 <div align="center">
 
-# 🌿 Leafy
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Project-Leafy/.github/main/assets/logo-wordmark-dark.svg">
+  <img src="https://raw.githubusercontent.com/Project-Leafy/.github/main/assets/logo-wordmark-light.svg" alt="Leafy" width="360">
+</picture>
 
 ### 사진 한 장으로 식물을 알아보고, AI로 진단하고, 때맞춰 챙겨 주는 반려식물 케어 서비스
 
